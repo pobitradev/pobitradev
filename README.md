@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Pobitra 👋
 
-<!--
-**Pobitradev1/Pobitradev1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie developer from **Bangladesh** 🇧🇩. I build practical tools that solve real problems — privacy & proxy tools, Android apps, web utilities and automation — and I run AI video channels on the side.
 
-Here are some ideas to get you started:
+## 🔭 What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Privacy & networking tools** — proxy checkers, VPN clients, IP intelligence
+- **Android apps** — clean, fast, single-purpose tools with polished UI
+- **Web utilities** — small tools people actually need every day
+- **Automation & AI video** — faceless channels and content pipelines
+
+## 🚀 My projects
+
+- 🧦 **[BulletSocks](https://github.com/Pobitradev1/BulletSocks)** — SOCKS5 VPN client for Android with a deep-blue liquid-glass UI (fork of SocksDroid)
+- ⚡ **ProxyPulse** — proxy checker with fraud score, exit-IP detection and geo/ISP details
+- 💸 **BulletCash** — get-paid-to rewards platform
+- 🌐 **Pulse Browser** — antidetect browser
+- 🎬 **OrbitSlide & Tiny Rescue Tales** — AI video channels (science explainers & rescue stories)
+
+## 🛠️ I build with
+
+JavaScript · Java (Android) · Next.js · Python · HTML/CSS · AI tools
+
+---
+
+⭐ *Lossless security. Minimal design.*
